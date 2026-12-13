@@ -21,25 +21,13 @@ target = "publications"
 href = "/publications"
 
 [[navigation]]
-title = "教学"
+title = "经历"
 type = "page"
-target = "teaching"
-href = "/teaching"
+target = "experience"
+href = "/experience"
 
 [[navigation]]
 title = "奖项"
 type = "page"
 target = "awards"
 href = "/awards"
-
-[[navigation]]
-title = "服务"
-type = "page"
-target = "services"
-href = "/services"
-
-[[navigation]]
-title = "简历"
-type = "page"
-target = "cv"
-href = "/cv"

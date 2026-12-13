@@ -3,6 +3,11 @@ title = "奖项"
 description = "我获得的荣誉与奖项。"
 
 [[items]]
+title = "头部人才计划"
+date = "2026"
+tags = ["中国"]
+
+[[items]]
 title = "荣誉学士学位（9/300）与优秀毕业生"
 subtitle = "华中科技大学"
 date = "2021"

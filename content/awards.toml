@@ -2,6 +2,10 @@ type = "card"
 title = "Awards"
 description = "Selected honors and distinctions."
 
+[[items]]
+title = "Top Talent Program"
+date = "2026"
+tags = ["China"]
 
 [[items]]
 title = "Honours Degree (9/300) & Outstanding Graduate"

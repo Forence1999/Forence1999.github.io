@@ -6,4 +6,4 @@
 
 工作上，我带领一个前沿技术探索的团队，研究下一代 Agent 的交互形态与长程体验（含 Proactivity、Memory、GenUI 交互等），及其自进化的算法优化。我也在积极关注 Agent 与 Agent、Agent 与人的场域互联，期待 A2A 带来的人、货、场、服务等的结构性变革！
 
-如果你也对这些方向感兴趣，欢迎通过[邮件](mailto:forence1999@outlook.com)与我联系！
+如果你也对这些方向感兴趣，欢迎通过[邮件](mailto:forence1999@outlook.com)与我联系！🤘
