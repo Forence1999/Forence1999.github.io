@@ -1,6 +1,10 @@
 [[news]]
-date = "2026-01"
-content = "`ToolSelf` and `TherapyGym` were prepared as ICML 2026 submissions on agentic systems and therapy chatbots. 🎉"
+date = "2026-11"
+content = "`EverydayBench` is now available on arXiv, covering agent evaluation on live user-facing digital work. 🎉"
+
+[[news]]
+date = "2026-09"
+content = "`TherapyGym` was accepted to NeurIPS 2026 (Evaluations and Datasets Track), covering clinical fidelity and safety in therapy chatbots. 🎉"
 
 [[news]]
 date = "2025-11"
@@ -8,15 +12,15 @@ content = "Graduated with a PhD in the School of Computing and Data Science from
 
 [[news]]
 date = "2025-09"
-content = "`TreeSynth` was selected as a Spotlight paper at NeurIPS 2025. 🎉"
+content = "`TreeSynth` was selected as a Spotlight paper at NeurIPS 2025, covering diverse data synthesis. 🎉"
 
 [[news]]
 date = "2025-08"
-content = "`QSpec` and `ProReason` appeared at EMNLP 2025, covering efficient inference and multimodal reasoning."
+content = "`QSpec` and `ProReason` appeared at EMNLP 2025, covering efficient inference and multimodal reasoning. 🎉"
 
 [[news]]
 date = "2025-01"
-content = "`MoS` and `Forewarned` were accepted to ICLR 2025."
+content = "`MoS` and `Forewarned` were accepted to ICLR 2025, covering parameter-efficient adaptation and failure-driven data synthesis. 🎉"
 
 [[news]]
 date = "2024-11"
@@ -24,4 +28,4 @@ content = "I began my entrepreneurial journey in family education. 🎉"
 
 [[news]]
 date = "2024-05"
-content = "`PRoLoRA` and `LoRA Meets Dropout` were accepted to ACL 2024."
+content = "`PRoLoRA` and `LoRA Meets Dropout` were accepted to ACL 2024, covering low-rank adaptation and its regularization. 🎉"

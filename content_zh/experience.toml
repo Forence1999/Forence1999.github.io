@@ -2,6 +2,20 @@ type = "card"
 title = "项目经历"
 description = "研究、产品与创业相关经历。"
 
+
+[[items]]
+title = "工作 - 头部人才计划"
+subtitle = "参与/领导者"
+date = "2026"
+content = '''
+- AI 搜索场景的数据清洗、数据蒸馏、监督微调、强化学习、奖励模型的全流程算法设计与优化。
+- 模型合版场景的数据清洗-配比-精简-融合、监督微调、bad case 修复、feature 新增等的算法优化。
+- skill 评测场景的任务定义、方案设计、工程开发、产品联调的全周期落地。
+- 面向开放场景的自适应 Rubrics 生成算法的设计与调优，实现 SOTA 效果。
+- 带领前沿技术探索团队，研究下一代 Agent 的交互形态与长程体验（含 Proactivity、Memory、GenUI等），及其自进化算法。
+- 积极关注并探索 Agent 与 Agent、Agent 与人的场域互联，及其带来的人、货、场、服务等的结构性变革！
+'''
+
 [[items]]
 title = "AI家庭教育"
 subtitle = "领导者"
