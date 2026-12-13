@@ -6,4 +6,4 @@ Beyond academia, I am deeply interested in startups and product building, especi
 
 At work, I lead a team exploring frontier technologies, focusing on the interaction paradigms and long-horizon experiences of next-generation agents — proactivity, memory, GenUI, and beyond — together with their recursive self-improvement (RSI) algorithms. I am also closely following agent-to-agent and agent-to-human interconnection, and look forward to the structural revolution that A2A will bring to people, goods, venues, services, and more!
 
-If any of this resonates with you, feel free to [reach out](mailto:forence1999@outlook.com).
+If any of this resonates with you, feel free to [reach out](mailto:forence1999@outlook.com)! 🤘
