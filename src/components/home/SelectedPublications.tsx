@@ -38,7 +38,7 @@ export default function SelectedPublications({ publications, title, enableOnePag
                     prefetch={true}
                     className="text-accent hover:text-accent-dark text-sm font-medium transition-all duration-200 rounded hover:bg-accent/10 hover:shadow-sm"
                 >
-                    {messages.home.viewAll} →
+                    {messages.home.viewAll}
                 </Link>
             </div>
             <div className="space-y-4">
